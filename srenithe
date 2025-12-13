@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>MY FIRST PAGE></title>
+</head>
+<body>
+<h1>ADDITION</h1>
+<label for="number 1">Number1:</label>
+<input type="number" id="number 1"><br><br>
+<label for="number 2">Number2:</label>
+<input type="number" id="number 2"><br><br>
+<button>ADD</button>
+</body>
+</html>
+
+
+
